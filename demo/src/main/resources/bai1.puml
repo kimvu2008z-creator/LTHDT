@@ -1,0 +1,6 @@
+@startuml
+skinparam ClassAttributeIconSize 0
+class quanlisanpham{
+    
+}
+@enduml
